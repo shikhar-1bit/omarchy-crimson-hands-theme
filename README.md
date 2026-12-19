@@ -2,9 +2,9 @@
 
 Warm skin-toned ASCII hands reach toward each other across a black background. A red band of light moves across them. The hand motion repeats every 18 seconds.
 
-![Crimson Hands wallpaper with the red light crossing the hands](preview.png)
+## Desktop screenshots
 
-![Crimson Hands palette preview](screenshots/palette.png)
+![Crimson Hands desktop and terminal palette](screenshots/1-desktop-colors.png)
 
 ## Install
 
